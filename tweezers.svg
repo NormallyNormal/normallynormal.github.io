@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 310">
+  <defs>
+    <pattern id="mesh" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#89aadc" fill="none" opacity=".45"/></pattern>
+    <linearGradient id="steel" x1="0" x2=".2" y1="0" y2="1"><stop stop-color="#fafcff"/><stop offset="1" stop-color="#7896bf"/></linearGradient>
+  </defs>
+  <path fill="#183963" d="M0 0h480v310H0z"/><path fill="url(#mesh)" d="M0 0h480v310H0z"/>
+  <path d="M-5 21 215 116 260 149 212 132-5 86ZM-5 289 215 194 260 161 212 178-5 224Z" fill="url(#steel)" stroke="#edfafc" stroke-width="1.5"/>
+  <g fill="none" stroke="#85f9ee" stroke-width="2"><circle cx="260" cy="155" r="55"/><path d="M260 80v39m0 72v39m36-75h39m-150 0h39"/></g>
+</svg>
